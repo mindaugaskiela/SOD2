@@ -6,4 +6,4 @@ Extract the ZIP to a writable folder and open **BEST MODS Launcher.exe**. The la
 
 Published mods and News appear in the launcher automatically. Select **Download** next to a mod to install it.
 
-[Version 1.7.1 release notes](https://github.com/mindaugaskiela/SOD2/releases/tag/v1.7.1) · [Version 1.3.1 archive and release notes](https://github.com/mindaugaskiela/SOD2/releases/tag/v1.3.1)
+[Version 1.7.1 release notes](https://github.com/mindaugaskiela/SOD2/releases/tag/v1.7.1)
